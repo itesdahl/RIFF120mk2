@@ -1,4 +1,4 @@
-# The RIFF120 DIY 3D printer medium and tall version
+# The RIFF120 mk2 DIY 3D printer medium and tall version
 ![170](riff120_170.png)
 ![250](riff240.png)
 
