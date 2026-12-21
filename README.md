@@ -3,15 +3,17 @@
 ![250](riff240.png)
 
 >[!NOTE]
->This is just a heads up about the next build. There are still corrections to be done in the CAD-model!
+>This is just a heads up about the next build some details might change
 
 
-## About the design and my own build:
+## About the design and components in my own build:
 
 - Max printable area 120x120x170 or 240mm, (X restricted by toolhead width)
 - 2020 extrusions 
 - Orange Pi Zero SBC (use any SBC with 3-4 USB ports)
-- Controller card with a total of 4 stepper drivers
+- SKR Pico
+- Waveshare SN65HVD230 CAN Board (for the Pico)
+- EBB36 toolboard
 - MGN 12H rails/carriage X
 - 10mm rods and bearings on Y 
 - 8mm rods and bearings on Z 
@@ -19,7 +21,7 @@
 - Klipper firmware 
 - Dual z steppermotors
 - Sensorless homing on X and Y 
-- Dragonburner with Sherpa micro
+- Dragonburner CPAP with Sherpa micro 
 - Low budget CPAP solution with 2 x 5015 fans 
 - 1 x 100W 24V power supply
 - 1 x HP server PSU 12V and 5V (heat bed + heater)
