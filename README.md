@@ -10,7 +10,7 @@
 
 - Max printable area 120x120x170 or 240mm, (X restricted by toolhead width)
 - 2020 extrusions 
-- Orange Pi Zero SBC (use any SBC with 3-4 USB ports)
+- Radxa Rock 3C SBC (use any SBC with 3-4 USB ports)
 - SKR Pico
 - Waveshare SN65HVD230 CAN Board (for the Pico)
 - EBB36 toolboard in CAN mode
@@ -21,7 +21,7 @@
 - Klipper firmware 
 - Dual z steppermotors
 - Sensorless homing on X and Y 
-- Dragonburner with Sherpa micro (or Voron Downdraft)
+- Dragonburner with Sherpa micro
 - Low budget CPAP solution with 2 x 5015 fans 
 - 1 x 10A 24V slim power supply
 - 1 x buckconvertor for 5V
