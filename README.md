@@ -13,7 +13,7 @@
 - Orange Pi Zero SBC (use any SBC with 3-4 USB ports)
 - SKR Pico
 - Waveshare SN65HVD230 CAN Board (for the Pico)
-- EBB36 toolboard
+- EBB36 toolboard in CAN mode
 - MGN 12H rails/carriage X
 - 10mm rods and bearings on Y 
 - 8mm rods and bearings on Z 
@@ -21,11 +21,12 @@
 - Klipper firmware 
 - Dual z steppermotors
 - Sensorless homing on X and Y 
-- Dragonburner CPAP with Sherpa micro 
+- Dragonburner with Sherpa micro (or Voron Downdraft)
 - Low budget CPAP solution with 2 x 5015 fans 
-- 1 x 100W 24V power supply
-- 1 x HP server PSU 12V and 5V (heat bed + heater)
-- Chamber heater 12V and 70W
+- 1 x 10A 24V slim power supply
+- 1 x buckconvertor for 5V
+- 1 x HP server PSU 12V (heat bed + chamber heater)
+- Chamber heater module 12V and 70W
 
 ![CAD](cad120.jpg)
 
