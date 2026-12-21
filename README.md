@@ -3,7 +3,7 @@
 ![250](riff240.png)
 
 >[!NOTE]
->This is just a heads up about the next build some details might change
+>This is just a heads up about the mk2, some details might still change
 
 
 ## About the design and components in my own build:
