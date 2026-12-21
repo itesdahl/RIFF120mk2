@@ -25,7 +25,7 @@
 - Dragonburner with Sherpa micro
 - Low budget CPAP solution with 2 x 5015 fans 
 - 1 x 10A 24V slim power supply
-- 1 x buckconverter for 5V
+- 1 x Buckconverter for 5V
 - 1 x HP server PSU 12V (heat bed + chamber heater)
 - Chamber heater module 12V and 70W
 
