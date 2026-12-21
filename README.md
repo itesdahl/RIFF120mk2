@@ -12,9 +12,9 @@
 - 2020 extrusions 
 - Radxa Rock 3C SBC (use any SBC with 3-4 USB ports)
 - SKR Pico
-- SKR 1.4 (just for the display, you can use the Pico for dual Z when using the EBB36 for the extruder).
+- SKR 1.4 (just for the display, you can use the Pico for dual Z when using the SHT36 V3 for the extruder).
 - Waveshare SN65HVD230 CAN Board (for the Pico)
-- EBB36 toolboard in CAN mode
+- SHT36 V3 toolboard with CAN bus
 - MGN 12H rails/carriage X
 - 10mm rods and bearings on Y 
 - 8mm rods and bearings on Z 
